@@ -1,0 +1,9 @@
+market_data.json
+market_feed.py
+update_radar.py
+update.bat
+render_static.py
+wind_backfill.csv
+*.log
+__pycache__/
+bak/
